@@ -1,0 +1,142 @@
+{
+  "AssetId": "69801d2d6b824680a01f237a1b2ca4a6",
+  "Data": {
+    "$type": "da11db195c86e0d4dae17a2c03a4ba9a, BlueprintAbility",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [
+      {
+        "$type": "66e032e5cf38801428940a1a0d14b946, AbilityEffectRunAction",
+        "name": "$AbilityEffectRunAction$2dcfc30b-8cf2-48b0-9f26-fa46e3f29b7f",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "SavingThrowType": "Unknown",
+        "Actions": {
+          "Actions": [
+            {
+              "$type": "4e5ac5e97bccb29429a528734d2051b2, ContextActionSpawnAreaEffect",
+              "name": "$ContextActionSpawnAreaEffect$5773e4de566348ce8b7833d9eced3a26",
+              "m_AreaEffect": "!bp_d04df67c4ce74eeeb376b485e129e4ca",
+              "DurationValue": {
+                "BonusValue": {
+                  "ValueType": "Simple",
+                  "Value": 0,
+                  "ValueRank": "Default",
+                  "ValueShared": "Damage",
+                  "Property": "None",
+                  "m_CustomProperty": null,
+                  "PropertyName": "Value1"
+                },
+                "RoundsValue": {
+                  "ValueType": "Simple",
+                  "Value": 5,
+                  "ValueRank": "Default",
+                  "ValueShared": "Damage",
+                  "Property": "None",
+                  "m_CustomProperty": null,
+                  "PropertyName": "Value1"
+                }
+              },
+              "OnUnit": false,
+              "SetSourceFact": false,
+              "FocusCameraOnEffect": false
+            }
+          ]
+        }
+      },
+      {
+        "$type": "e24ab0051c19c0a429aa51163704840a, AbilityCasterAbilityGroupOnCooldown",
+        "name": "$AbilityCasterAbilityGroupOnCooldown$04249ee4-1bca-4b15-b76f-ef07982edf17",
+        "m_Flags": 0,
+        "PrototypeLink": {
+          "guid": "",
+          "name": ""
+        },
+        "m_Overrides": [],
+        "Not": true,
+        "m_AffectedGroup": "!bp_4232c1b015d14d91b04147c53213b9b5"
+      }
+    ],
+    "Author": "Unknown",
+    "Comment": "",
+    "m_DisplayName": {
+      "m_Key": "780f31d4-a73d-4f46-ab5f-a016b6f23def",
+      "m_OwnerString": "69801d2d6b824680a01f237a1b2ca4a6",
+      "m_OwnerPropertyPath": "m_DisplayName",
+      "m_JsonPath": "Strings/Mechanics/Blueprints\\Classes\\Psyker\\Sanctic\\Zara\\zz_SancticPsychicWardingsofTitanSanctuaryAbility_m_DisplayName.json",
+      "Shared": null
+    },
+    "m_Description": {
+      "m_Key": "df5fcac5-fd57-44f3-9fa0-523d38bd24c5",
+      "m_OwnerString": "69801d2d6b824680a01f237a1b2ca4a6",
+      "m_OwnerPropertyPath": "m_Description",
+      "m_JsonPath": "Strings/Mechanics/Blueprints\\Classes\\Psyker\\Sanctic\\Zara\\zz_SancticPsychicWardingsofTitanSanctuaryAbility_m_Description.json",
+      "Shared": null
+    },
+    "m_Icon": {
+      "guid": "9860032edffb91849ade73cb5b08a3c6",
+      "fileid": 21300000
+    },
+    "m_AllowNonContextActions": false,
+    "Type": "Spell",
+    "Range": "Personal",
+    "CustomRange": 12,
+    "MinRange": 0,
+    "ActionPointCost": 1,
+    "AbilityParamsSource": "PsychicPower",
+    "PsychicPower": "Minor",
+    "VeilThicknessPointsToAdd": 1,
+    "ParamsSkill": "SkillAthletics",
+    "CooldownRounds": 1,
+    "CanTargetPoint": true,
+    "CanTargetEnemies": false,
+    "CanTargetFriends": true,
+    "CanTargetSelf": true,
+    "Hidden": false,
+    "HiddenInUI": false,
+    "DisableBestShootingPosition": false,
+    "NeedEquipWeapons": false,
+    "NotOffensive": false,
+    "ShowInDialogue": false,
+    "IsStarshipAbility": false,
+    "EffectOnAlly": "None",
+    "EffectOnEnemy": "None",
+    "m_Parent": null,
+    "Animation": "Directional",
+    "CastInOffHand": false,
+    "UseOnMechadendrite": false,
+    "UsedMechadendrite": "Utility",
+    "m_TargetMapObjects": false,
+    "IsFreeAction": false,
+    "ShouldTurnToTarget": true,
+    "SyncRotationAndAttack": false,
+    "SyncRotationDelay": 0.0,
+    "m_IsStratagem": false,
+    "UsingInThreateningArea": "CanUseWithoutAOO",
+    "UsingInOverwatchArea": "WillCauseAttack",
+    "CombatStateRestriction": "NoRestriction",
+    "m_AbilityGroups": [
+      "!bp_36fdf1bc96884a9e803dcbcc8e447785",
+      "!bp_926c66e10782441bac49945d306697e1",
+      "!bp_82838157150f4d86bab8507a78631819",
+      "!bp_172bd23e1dbc4bd0896e03a11ad823e7",
+      "!bp_4232c1b015d14d91b04147c53213b9b5"
+    ],
+    "MaterialComponent": {
+      "m_Item": null,
+      "Count": 1
+    },
+    "DisableLog": false,
+    "ResourceAssetIds": [],
+    "m_FXSettings": "!bp_23046bd107bf402990fec47a5e368d01",
+    "m_AbilityTag": "None",
+    "m_CombatHudCommandsOverride": null
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

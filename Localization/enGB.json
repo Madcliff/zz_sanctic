@@ -1,0 +1,460 @@
+{
+  "strings": {
+    "50929dc5-8f1f-4234-9ef3-d9e60394a6cc": {
+      "Offset": 0,
+      "Text": "Scholar Empyrean"
+    },
+    "c4db2183-875e-4b4d-8d4b-72e4d2269bd1": {
+      "Offset": 0,
+      "Text": "Millennia of human evolution have given rise to whole generations of psykers within the Imperium, gifted souls with a talent for manipulating potent yet unpredictable power. Mystics are those the Warp has touched in some way, gaining a measure of control over its unnatural tides and a glimmer of insight into its use. Either as Primaris Psykers, primitive Warp-seers, or renegade sorcerers, Mystics represents Mankind's connection to the Sea of Souls and the powers and denizens which dwell within. Their cursed gifts lead many of them to view all things as interconnected. Even the slightest occurrence can be seen as signs from beyond, and technology as an unreliable prop against the terrors unseen. To even glimpse what exists beyond the veil is to see the fragile nature of reality, and know of horrors no ordinary Imperial citizen can be allowed to see. The Immaterium and its use can offer a man salvation when he needs it most, a weapon to use against his enemies, or a glimpse of the future to guide his actions. However, like the ancient Terran sea of old, it is unpredictable, untameable, and can change in an instant. This is the peril that all Mystics must live with, the knowledge that for all the power their gifts might bring and the position it might grant them, eventually it will likely destroy them. Mystics are defined by their connection to the Warp, providing them with knowledge beyond that which man was meant to know, and of humanity's only true defence against the terrible entities which hungrily wait across this gulf in reality."
+    },
+    "251d01ac-6689-4394-8c71-0c6786166b76": {
+      "Offset": 0,
+      "Text": "Chosen of the Emperor"
+    },
+    "86f5490c-6fce-4e18-be29-ad35439a8a59": {
+      "Offset": 0,
+      "Text": "Reduce Veil Degradation and increase Psi Rating"
+    },
+    "63607d08-9242-49a6-90b2-075ee9c6c660": {
+      "Offset": 0,
+      "Text": "Chosen of the Emperor"
+    },
+    "240bc789-5948-44f6-b160-3d2bd17d5c03": {
+      "Offset": 0,
+      "Text": "Increase Psi Rating"
+    },
+    "432da95c-4621-4eff-9c82-38f8441ccc89": {
+      "Offset": 0,
+      "Text": "Chosen of the Emperor"
+    },
+    "0c8c816e-a5ae-45cd-a24e-f5c6e4630211": {
+      "Offset": 0,
+      "Text": "Reduce Veil Degradation and increase Psi Rating"
+    },
+    "e9a97bd3-302a-4f98-b042-a579b2501d19": {
+      "Offset": 0,
+      "Text": "Psi Rating 1"
+    },
+    "edfdddc5-f0a4-48fc-9f99-2450f4907560": {
+      "Offset": 0,
+      "Text": "With many hours of careful dedication, it is possible for an Adept of the Schola Psykana to increase their Psi rating by +1."
+    },
+    "3d49d449-7737-4a68-bb34-dc9a494c7e5f": {
+      "Offset": 0,
+      "Text": "Psi Rating 2"
+    },
+    "eb9baefa-9cf3-40b7-864f-c9b7a743f820": {
+      "Offset": 0,
+      "Text": "With many hours of careful dedication, it is possible for an Adept of the Schola Psykana to increase their Psi rating by +1."
+    },
+    "44266f67-29c3-4b83-ae2b-cdf31bbd249d": {
+      "Offset": 0,
+      "Text": "Psi Rating 3"
+    },
+    "5fbf2089-b9c7-42c4-9ffb-8620bcee459e": {
+      "Offset": 0,
+      "Text": "With many hours of careful dedication, it is possible for an Adept of the Schola Psykana to increase their Psi rating by +1."
+    },
+    "40fec688-4117-4bdd-8737-70b8c60d631c": {
+      "Offset": 0,
+      "Text": "Psi Rating 4"
+    },
+    "ff275b87-bbd2-4f43-895f-d54e38e4d84d": {
+      "Offset": 0,
+      "Text": "With many hours of careful dedication, it is possible for an Adept of the Schola Psykana to increase their Psi rating by +1."
+    },
+    "8f74ed8b-89dc-40f6-8718-5b823d7b030c": {
+      "Offset": 0,
+      "Text": "Psi Rating 5"
+    },
+    "560e2b3d-ac6a-4f60-b459-390eef157f0b": {
+      "Offset": 0,
+      "Text": "With many hours of careful dedication, it is possible for an Adept of the Schola Psykana to increase their Psi rating by +1."
+    },
+    "a6ea479d-b212-4009-bfcf-c2a0f4b353bf": {
+      "Offset": 0,
+      "Text": "Reading of the Emepror's Tarot"
+    },
+    "1c65da8e-85e8-4cba-8536-025997e9a059": {
+      "Offset": 0,
+      "Text": "The reading of the Emperor's Tarot is a common means of divination availiable to the Psyker's of the Imperium. All alies within a radius of 4 cells gain an extra turn, with Willpower Bonus MP and 3AP. This ability has a 3 round cooldown."
+    },
+    "3940ea70-d86a-4d43-aba5-695ceb8cb673": {
+      "Offset": 0,
+      "Text": "Readings of the Emperor's Tarot"
+    },
+    "e1b2f65c-4155-4764-9cf5-c462a6a35fef": {
+      "Offset": 0,
+      "Text": "The reading of the Emperor's Tarot is a common means of divination availiable to the Psyker's of the Imperium. All alies within a radius of 4 cells gain an extra turn, with Willpower Bonus MP and 3AP. This ability has a 3 round cooldown."
+    },
+    "c4f57804-1c38-41cb-b249-3e8c466933bd": {
+      "Offset": 0,
+      "Text": "Inquisitor"
+    },
+    "0d71b2c8-27f8-4d24-b5df-6aa9f648a2a7": {
+      "Offset": 0,
+      "Text": "Blessings of Titan"
+    },
+    "30abb5b1-ccad-43bf-b124-88b7eddf5c68": {
+      "Offset": 0,
+      "Text": "The blessings of the scholar-warriors of Titan are known to be able to change the very face of the battlefield. With the aid of inquisitorial sources, these secrets of self-enhancement are now yours to command."
+    },
+    "cb3f050e-b673-491d-95a1-839256dd1b59": {
+      "Offset": 0,
+      "Text": "Blessings of Titan (Aegis)"
+    },
+    "2719c389-c4bc-46f7-a75a-27605f7d49f3": {
+      "Offset": 0,
+      "Text": "Blessings of Titan (Aegis)"
+    },
+    "e875b250-dd05-4816-81d3-9da9787fae4b": {
+      "Offset": 0,
+      "Text": "Blessings of Titan"
+    },
+    "22af4ded-e5d3-4241-b698-0551d8fa08ba": {
+      "Offset": 0,
+      "Text": "Blessings of Titan (Nemesis)"
+    },
+    "0b51d0bd-c6a5-4fa6-980f-8419cd2d9012": {
+      "Offset": 0,
+      "Text": "Blessings of Titan (Nemesis)"
+    },
+    "0ecec785-3777-409e-8255-e5c4b768c12d": {
+      "Offset": 0,
+      "Text": "Blessings of Titan (Sanctic Hymns)"
+    },
+    "a7258bd0-7bea-4db8-8c49-44b2f97d73e1": {
+      "Offset": 0,
+      "Text": "By chanting one of the ancient hymns, it is possible to focus your psychic powers, increasing your abilities to wield the forces of the warp. Gain +1 Psy Rating."
+    },
+    "04a12c0e-4755-4e69-a234-b3f1a9fb9b1d": {
+      "Offset": 0,
+      "Text": "Blessings of Titan (Sanctic Hymns)"
+    },
+    "a77d8044-2464-4764-bccc-e0d0f6679d71": {
+      "Offset": 0,
+      "Text": "A sanctic hymn, infuses you with +1 Psi Rating"
+    },
+    "d2682264-c09c-4386-89bc-fe622b1acfb2": {
+      "Offset": 0,
+      "Text": "<u>1+ {g|Encyclopedia:PsyRating}psy rating{/g} x ({g|Encyclopedia:Resolve}resolve{/g}/2 +1)</u>"
+    },
+    "8f980f3c-252b-49a1-b46b-3874512b1217": {
+      "Offset": 0,
+      "Text": "<u>1+ {g|Encyclopedia:PsyRating}psy rating{/g} x {g|Encyclopedia:Resolve}resolve{/g}</u>"
+    },
+    "ba5a4200-55dd-4fb4-90e6-c4352fd7cf33": {
+      "Offset": 0,
+      "Text": "Cleansing Flame"
+    },
+    "e24a87ca-22c6-45a9-aeba-bf6ada26d7b7": {
+      "Offset": 0,
+      "Text": "A powerful burst of flame, that clings to the ground, inflicting harm to those who enter it."
+    },
+    "e3611510-22c7-4863-acac-b32c4b3ee2c7": {
+      "Offset": 0,
+      "Text": "1+ {g|Encyclopedia:PsyRating}psy rating{/g} x {g|Encyclopedia:Resolve}resolve{/g}"
+    },
+    "520a186c-9cfe-4f28-9dd3-4fdfcb67a2e6": {
+      "Offset": 0,
+      "Text": "Cleansing Flame (Circle)"
+    },
+    "f20883d7-61fa-4715-a9cc-2de89ae65da2": {
+      "Offset": 0,
+      "Text": "Conjure forth a blast of sacral flame, inflicting holy damage to your enemies, and a lingering malaise that does additional harm to daemons and pyskers.\nDoes from (1 to {uip|FlameCircle|93a883d9d1124dcf81e2f1c6c7978d64}) Warp Damage."
+    },
+    "9a1f7061-55e8-4b76-a8cf-0f78122e0f91": {
+      "Offset": 0,
+      "Text": "1+ {g|Encyclopedia:PsyRating}psy rating{/g} x ({g|Encyclopedia:Resolve}resolve{/g}/2 +1)"
+    },
+    "32c5c9bd-2893-457a-a590-8865b8b25904": {
+      "Offset": 0,
+      "Text": "Cleansing Flame (Cone)"
+    },
+    "8557abb7-1806-4c19-bc31-08034f7f183f": {
+      "Offset": 0,
+      "Text": "Conjure forth a raging torrent of sacral flame, inflicting holy damage to your enemies, and a lingering malaise that does additional harm to daemons and pyskers.\nDoes from ( 1 to {uip|FlameCone|93a883d9d1124dcf81e2f1c6c7978d64})"
+    },
+    "533f8aae-245d-4883-8c09-60ca91e5fded": {
+      "Offset": 0,
+      "Text": "Cleansing Flame"
+    },
+    "41a42e99-83b5-4841-bbb2-8562cea0f0a4": {
+      "Offset": 0,
+      "Text": "Call forth the fires that purge the soul, and burn away the sin of the Daemon."
+    },
+    "cfc9a208-a66d-498f-bc44-af05640d9154": {
+      "Offset": 0,
+      "Text": "<u>1+{g|Encyclopedia:PsyRating}psy rating{/g} + ({g|Encyclopedia:Resolve}resolve{/g} /2 +1) </u>"
+    },
+    "619ebe49-279a-48dd-8e5a-6b4a875b8e30": {
+      "Offset": 0,
+      "Text": "Fury of the Emperor"
+    },
+    "1e632e26-4e8e-40e6-b49e-9ef4993330db": {
+      "Offset": 0,
+      "Text": "The spiritual might of the Emperor of Mankind has both the capacity to repel or to attract. When channelled, it becomes a mighty force reaching beyond the psyker, striking them away, or pulling them forth."
+    },
+    "de4fe00e-836c-48dc-a098-c18ee6ae751f": {
+      "Offset": 0,
+      "Text": "<u>({g|Encyclopedia:PsyRating}psy rating{/g} /2 +1) + ({g|Encyclopedia:Resolve}resolve{/g} /2 +1) </u>"
+    },
+    "fb925408-e6bd-4737-803d-3c41b805226f": {
+      "Offset": 0,
+      "Text": "Emperor's Fury (Pull)"
+    },
+    "7b3703d6-ad94-44d0-97b7-0ea52c8602e8": {
+      "Offset": 0,
+      "Text": "A mighty forceful strike, inflicting ( 1 to {uip|Damage|1fc281a5d9cf4d34856e5ad901ea02fd}) damage and pulling enemies towards the caster."
+    },
+    "1ae221f4-5439-4dc7-a1fe-98c4b8ab9b3a": {
+      "Offset": 0,
+      "Text": "<u>({g|Encyclopedia:PsyRating}psy rating{/g} /2 +1) + ({g|Encyclopedia:Resolve}resolve{/g} /2 +1) </u>"
+    },
+    "628dbd20-17a4-4b92-9eb2-ae51eef728c0": {
+      "Offset": 0,
+      "Text": "Emperor's Fury (Push)"
+    },
+    "4c8d5333-d3fc-4889-b4d4-f44917572b72": {
+      "Offset": 0,
+      "Text": "A mighty forceful strike, inflicting ( 1 to {uip|Damage|1fc281a5d9cf4d34856e5ad901ea02fd}) damage and pushing enemies away the caster."
+    },
+    "52eaebd7-5ff2-4828-8d64-b64d50730aba": {
+      "Offset": 0,
+      "Text": "Fury of the Emperor"
+    },
+    "57beaf60-0648-435d-908e-042ad4e37dfe": {
+      "Offset": 0,
+      "Text": "Emperor's Fury (Targeted Pull)"
+    },
+    "46b964eb-a36f-43b4-b404-3a7b5b0c96ed": {
+      "Offset": 0,
+      "Text": "A selective strike, inflicting ( 1 to {uip|Damage|1fc281a5d9cf4d34856e5ad901ea02fd}) damage and pulling the target towards the caster."
+    },
+    "3696c1aa-d0f7-45fd-8cdf-0fe11fdd0388": {
+      "Offset": 0,
+      "Text": "Emperor's Fury (Targeted Push)"
+    },
+    "167da94f-175c-4b8c-8dce-45a941df651a": {
+      "Offset": 0,
+      "Text": "A selective strike, inflicting ( 1 to {uip|Damage|1fc281a5d9cf4d34856e5ad901ea02fd}) damage and forcing the target away from the caster."
+    },
+    "74731e48-933e-419f-a84a-9db4c6e8d1a2": {
+      "Offset": 0,
+      "Text": "Blessings of the Emperor"
+    },
+    "38c27c7d-cb5d-4cbe-ae25-9635b473eedb": {
+      "Offset": 0,
+      "Text": "Emperor's Righteousness"
+    },
+    "c00d80da-70e4-4cd8-a24f-a4bbe256c7b4": {
+      "Offset": 0,
+      "Text": "Emperor's Righteousness"
+    },
+    "54c90a70-9bdb-4465-9172-4254d2c5477d": {
+      "Offset": 0,
+      "Text": "Sanctic Hood"
+    },
+    "9be4358a-9cf6-4f6d-84f9-07efa529ca85": {
+      "Offset": 0,
+      "Text": "Sanctic Hood"
+    },
+    "19fe3e86-a3b9-4844-aebf-1971f79afed9": {
+      "Offset": 0,
+      "Text": "Sanctic Hood"
+    },
+    "542ae897-aa89-42d6-b652-7fcc1dc8d869": {
+      "Offset": 0,
+      "Text": "Blessings of Titan"
+    },
+    "2b971c8a-2794-48bb-b5c1-ba46fc20f1ef": {
+      "Offset": 0,
+      "Text": "<u>1+ {g|Encyclopedia:PsyRating}psy rating{/g}</u>"
+    },
+    "1287cd57-7348-430d-a4ec-beb5e7df5dfe": {
+      "Offset": 0,
+      "Text": "Psychic Communion"
+    },
+    "6aca3c45-1cea-45c1-9736-23be64cc683c": {
+      "Offset": 0,
+      "Text": "Psykers, called together, bringing their voices to the Emperor can bring about effects known to be miraculous. This power, built from the brotherhood of psykers, is now within the remit of your sacred powers."
+    },
+    "d3ae9367-ddf5-426b-9be0-463d26b67dc0": {
+      "Offset": 0,
+      "Text": "Psychic Communion (Chain Chanting)"
+    },
+    "51b55e91-89b7-4347-b392-7882f92e1d7a": {
+      "Offset": 0,
+      "Text": "When your psychic powers turn inwards, it is possible to enter a fierce state of collective power, where your abilities build upon each other when cast in sequence. For the next two rounds you enter enter a state of chain chanting.\nIn this state, each psychic power cast has a 60% chance to change veil degeneration by -2, and to cost no action points, and a 40% chance to enable another attack, change the veil degeneration by +3."
+    },
+    "720593b5-46da-4042-9aa6-eb2b8e8fa6ab": {
+      "Offset": 0,
+      "Text": "Chain Chanting"
+    },
+    "a922aaed-b4b4-48a4-8777-ef3abd3c9a16": {
+      "Offset": 0,
+      "Text": "When your psychic powers turn inwards, it is possible to enter a fierce state of collective power, where your abilities build upon each other when cast in sequence. For the next two rounds you enter enter a state of chain chanting.\nIn this state, each psychic power cast has a 60% chance to change veil degeneration by -2, and to cost no action points, and a 40% chance to enable another attack, change the veil degeneration by +3."
+    },
+    "507f9ae2-c4e0-48e8-b465-66676ea4c85b": {
+      "Offset": 0,
+      "Text": "Psychic Communion"
+    },
+    "ae4d86ec-a179-42e7-b7b4-8a5aaaec3bb7": {
+      "Offset": 0,
+      "Text": "All allies in a circle with a 5-cell radius gain\n+{uip|Resolve|6285e5ba2a804e3d9df1dd5f7fa819f2} {g|Encyclopedia:Resolve}resolve{/g}"
+    },
+    "3521bcd8-616e-4676-8323-fd0562017c9a": {
+      "Offset": 0,
+      "Text": "Psychic Communion (Prognosticator's Insight)"
+    },
+    "7438e5d9-ee55-49cc-acbe-7f00172021e1": {
+      "Offset": 0,
+      "Text": "Psychic Communion (Brotherhood of Psykers)"
+    },
+    "eed39f46-7609-4ca2-9f10-c448cf3c0464": {
+      "Offset": 0,
+      "Text": "A terrifying chant echoes low from the throat of all the nearby Sanctic Psykers. As their choir grows in its intensity, their psychic mighty is transformed. All Sanctic Psykers gain +1 Psi Rating."
+    },
+    "31752dfc-d208-4187-b9aa-b8a01eee3b7b": {
+      "Offset": 0,
+      "Text": "Psychic Communion (Brotherhood of Psykers)"
+    },
+    "ee2485a9-0152-4416-8f7d-b2e2b6f8184c": {
+      "Offset": 0,
+      "Text": "A terrifying chant echoes low from the throat of all the nearby Sanctic Psykers. As their choir grows in its intensity, their psychic mighty is transformed. All Sanctic Psykers gain +1 Psi Rating."
+    },
+    "232ab5ab-e570-4c03-9c58-0fd38629fe64": {
+      "Offset": 0,
+      "Text": "<u>1+ {g|Encyclopedia:PsyRating}psy rating{/g}</u>"
+    },
+    "5ac9f730-29be-4680-babe-4427ca2f0243": {
+      "Offset": 0,
+      "Text": "Psychic Communion (Hold the Line)"
+    },
+    "9388de68-a1a7-4482-add1-0c5f1e757616": {
+      "Offset": 0,
+      "Text": "There are some tasks that are fitting only for the psykers who wield the sanctified powers of the Emperor's chosen few. You must hold the line against the forces of the Immaterium that challenge the dominion of man.\nChange veil degradation -{uip|PsiRating|200988fd64744027b6f0ac5c5f6eabb4}"
+    },
+    "efcfa0bc-cd6f-427b-8808-693cc29fd166": {
+      "Offset": 0,
+      "Text": "<u>{g|Encyclopedia:PsyRating}psy rating{/g} x ({g|Encyclopedia:WarhammerWillpower}WP{/g} bonus + {g|Encyclopedia:Resolve}resolve{/g})</u>"
+    },
+    "9ac75b01-f38e-4f94-8944-a232c2c6fdae": {
+      "Offset": 0,
+      "Text": "Wardings of Titan"
+    },
+    "536a4117-9ded-44eb-992d-0820effcacee": {
+      "Offset": 0,
+      "Text": "Some secrets held in the libraries of the fortress moon are uniquely suited to the arts of protection. Thw wardings of Titan promise many methods to change the nature of your struggle with the infernal powers."
+    },
+    "780f31d4-a73d-4f46-ab5f-a016b6f23def": {
+      "Offset": 0,
+      "Text": "Wardings of Titan (Sanctuary)"
+    },
+    "df5fcac5-fd57-44f3-9fa0-523d38bd24c5": {
+      "Offset": 0,
+      "Text": "A mighty dome of Psychic Energies comes into being aorund the caster. While it is active it grants all who shelter beneath its mighty dome a {uip|Sanctuary|70bbfc85076e4e01bb90be0ea7feed6d}% chance to ignore damage."
+    },
+    "da7f7ffb-c84b-4d67-b561-fc023c94e867": {
+      "Offset": 0,
+      "Text": "Wardings of Titan (Sanctuary)"
+    },
+    "524893bd-056e-4054-8f07-e3360443ec66": {
+      "Offset": 0,
+      "Text": "Wardings of Titan (Shrouding)"
+    },
+    "c526a8e7-80bb-461d-b506-2a1b99de22d0": {
+      "Offset": 0,
+      "Text": "By calling forth the blessed mists of the moon of Saturnit is possible to grant to all who seek its shelter a cover from the ailments of war. All units within this barrier count as being within cover."
+    },
+    "2803154b-0220-483f-a807-1f595649611c": {
+      "Offset": 0,
+      "Text": "Wardings of Titan (Shrouding)"
+    },
+    "97b14b37-9e12-43ba-8e05-ab342e2b3d4b": {
+      "Offset": 0,
+      "Text": "<u>1+ {g|Encyclopedia:PsyRating}psy rating{/g} x ({g|Encyclopedia:WarhammerWillpower}WP{/g} bonus + {g|Encyclopedia:Resolve}resolve{/g})</u>"
+    },
+    "a5aec4ae-a44b-4e4f-a8b4-bfaea9f1636e": {
+      "Offset": 0,
+      "Text": "<u>2 x {g|Encyclopedia:PsyRating}psy rating{/g} x ({g|Encyclopedia:WarhammerWillpower}WP{/g} bonus + {g|Encyclopedia:Resolve}resolve{/g})</u>"
+    },
+    "f4069c0f-e6d3-43dd-9d49-2576bce9f0eb": {
+      "Offset": 0,
+      "Text": "Storm of the Emperor's Wrath"
+    },
+    "6b559fd8-6835-4741-991a-d36d72445e56": {
+      "Offset": 0,
+      "Text": "There are many great powers of warp energies that can be wielded to lash out at your foes. To call forth the storms of the gas giants is to call forth sanctified lightning blessed by the Emperor."
+    },
+    "b82f1fae-6c7f-48bb-873e-9422def91ebd": {
+      "Offset": 0,
+      "Text": "Daemonkiller"
+    },
+    "bad419c0-cf31-496e-b501-1510e00106c0": {
+      "Offset": 0,
+      "Text": "Storm of the Emperor's Wrath"
+    },
+    "f7aa1af7-ca33-4235-b228-9c7269a48293": {
+      "Offset": 0,
+      "Text": "A powerful ability that calls forth a singularity that pulls enemies into a void.\nLearning this ability grants several passive skills. The Veil will regernate by 10 points at the beginning of the character's turn, as well as each time a Sanctic power kills an enemy. Further more, each time an enemy dies to a Sanctic Power the potency of Storm of the Emperor's Wrath increases. Finally, the skill required to manipulate warp vortexes provides substantial insight in avoiding warp phenomena and its perils."
+    },
+    "c97ecf26-2b92-4484-b9c2-4397ca874a49": {
+      "Offset": 0,
+      "Text": "Scourging"
+    },
+    "d5f39050-4db7-449a-b142-ff1bc83b2cc8": {
+      "Offset": 0,
+      "Text": "The Psyker calls down a vast psychic storm, dealing {uip|Storm|2f2a9af8b9e64de7b6c4fbedb32a2461} {g|Encyclopedia:EnergyDamage}energy damage{/g} in a 4-cell radius area. After 2 {g|Encyclopedia:Turn}turns{/g} the storm returns to warp, dealing 2 x {uip|Storm|2f2a9af8b9e64de7b6c4fbedb32a2461} energy {g|Encyclopedia:DamageGlossary}damage{/g}."
+    },
+    "a1d9bd49-6097-44e9-8f7c-159594ab5045": {
+      "Offset": 0,
+      "Text": "Scouring"
+    },
+    "1e16e01d-8c00-4b01-9c0c-e6a35df62e1b": {
+      "Offset": 0,
+      "Text": "The Psyker calls down a vast psychic storm, dealing 10 +{g|Encyclopedia:EnergyDamage}energy damage{/g} in a 4-cell radius area. After 2 {g|Encyclopedia:Turn}turns{/g} the storm returns to warp, dealing 35 energy {g|Encyclopedia:DamageGlossary}damage{/g}."
+    },
+    "d9ebc64a-823b-42bb-8ae9-4e2c78c2595a": {
+      "Offset": 0,
+      "Text": "Smite"
+    },
+    "7f137900-03c1-4673-a08b-c0aa289187c7": {
+      "Offset": 0,
+      "Text": "Chains up to 4 targets within a 3-cell radius, dealing {uip|Smite|2f2a9af8b9e64de7b6c4fbedb32a2461} to each."
+    },
+    "3a45621a-0382-4fd0-80bb-409edfcaa395": {
+      "Offset": 0,
+      "Text": "1+ {g|Encyclopedia:PsyRating}psy rating{/g} x (Sanctic Power Kills {uip|SancticStacks|37c8c7746a574e89b6c8efc8034f0947} + {g|Encyclopedia:Resolve}resolve{/g})"
+    },
+    "76dd9d1c-b8ab-492c-8116-1aa0f5da9e04": {
+      "Offset": 0,
+      "Text": ""
+    },
+    "17f53c48-717b-451b-a8fa-109bdc45a4d6": {
+      "Offset": 0,
+      "Text": "Vortex of Doom"
+    },
+    "3fc8694f-dbc5-4a57-acbf-b68b39dd82ab": {
+      "Offset": 0,
+      "Text": "Conjuring forth a mighty storm of psychic fury, to strike dead your foes.\nDoes from ( {uip|MinDamage|37c8c7746a574e89b6c8efc8034f0947} to {uip|Damage|37c8c7746a574e89b6c8efc8034f0947})"
+    },
+    "081f62c3-a7b9-4278-bf2d-4b4e45af6467": {
+      "Offset": 0,
+      "Text": "Vortex of Doom"
+    },
+    "05ee32b1-2039-43ce-8f52-4e8f43326cf5": {
+      "Offset": 0,
+      "Text": "A powerful ability that calls forth a singularity that pulls enemies into a void.\nEvery kill with a Sanctic Power will increase the upper damage limit of this ability."
+    },
+    "a1e4aaab-bcfd-4a82-a115-b51821981e6c": {
+      "Offset": 0,
+      "Text": "Staff of the Sigilite"
+    },
+    "d2909bde-2dbc-4501-9287-b8415b1d7d81": {
+      "Offset": 0,
+      "Text": "The wielder of this staff (power level 25) gains the <b>Emperor's Wrath</b> {g|Encyclopedia:Ability}ability{/g}. The ability is also available in its {g|Encyclopedia:HeroicAct}heroic act{/g} and {g|Encyclopedia:DesperateMeasure}desperate measure{/g} versions. Power level affects the {g|Encyclopedia:DamageGlossary}damage{/g} and healing of this power.\nSanctic {g|Encyclopedia:PsykerPowersGlossary}psychic powers{/g} (including all versions of <b>Emperor's Wrath</b>) heal allies instead of damaging them.\n<indent=5%>+20 {g|Encyclopedia:WarhammerWillpower}Willpower{/g}</indent>\n<indent=5%>+10 {g|Encyclopedia:WarhammerFellowship}Fellowship{/g}</indent>"
+    }
+  }
+}

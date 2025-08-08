@@ -1,0 +1,40 @@
+{
+  "AssetId": "86ea198b073347d0a2555298803fd249",
+  "Data": {
+    "$type": "b3be5ca3c50947c4bbf339bd29a95405, BlueprintAbilityVisualFXSettings",
+    "PrototypeLink": "",
+    "m_Overrides": [],
+    "Components": [],
+    "Author": "Unknown",
+    "Comment": "",
+    "m_Projectiles": [
+      "!bp_531277a5878148faa8c9be3bea5ba1a7"
+    ],
+    "m_ProjectileOriginType": "Caster",
+    "m_ProjectileOrigin": "!bp_5aba51469dbd4aa7a7fdfeb9ed62f5ad",
+    "m_ProjectileTarget": null,
+    "m_UseRandomLocatorInGroup": false,
+    "Recoil": "LinearFlamer",
+    "AnimationEvents": [],
+    "MechanicalEvents": [
+      {
+        "m_Event": "ProjectileLaunched",
+        "m_Target": "CasterWeapon",
+        "m_OverrideTargetOrientationSource": false,
+        "m_Settings": {
+          "UseRandomVisualFX": false,
+          "FXs": [
+            {
+              "Prefab": {
+                "AssetId": "aa70a9eb70cadd14c8d5dfd21e17442d"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Meta": {
+    "ShadowDeleted": false
+  }
+}

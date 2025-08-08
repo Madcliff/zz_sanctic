@@ -1,0 +1,29 @@
+{
+  "Bonuses": [
+    {
+      "PatchType": "Insert",
+      "NewElement": 129100,
+      "InsertAfterTarget": 129100
+    },
+    {
+      "PatchType": "Insert",
+      "NewElement": 129100,
+      "InsertAfterTarget": 129100
+    },
+    {
+      "PatchType": "Insert",
+      "NewElement": 129100,
+      "InsertAfterTarget": 129100
+    },
+    {
+      "PatchType": "Insert",
+      "NewElement": 129100,
+      "InsertAfterTarget": 129100
+    },
+    {
+      "PatchType": "Insert",
+      "NewElement": 129100,
+      "InsertAfterTarget": 129100
+    }
+  ]
+}

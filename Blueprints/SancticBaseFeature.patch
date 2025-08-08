@@ -1,0 +1,176 @@
+{
+  "Components": [
+    {
+      "PatchType": "PatchElement",
+      "Target": "$AddFeaturesToLevelUp$b4bce8ce-2581-459f-80d6-654b3e034927",
+      "ElementPatch": {
+        "m_Features": [
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d06f8b7965bd4ea79b1b80878784477a",
+            "InsertAfterTarget": "!bp_7d4974feb0804b12bb3b673aa665ced3"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_7567621ce60a4066b34140994450ced9",
+            "InsertAfterTarget": "!bp_d06f8b7965bd4ea79b1b80878784477a"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_625ca6c088b940f3a6441b0e214697e2",
+            "InsertAfterTarget": "!bp_7567621ce60a4066b34140994450ced9"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_ab34171eaa2d48c2956d36dba395e201",
+            "InsertAfterTarget": "!bp_625ca6c088b940f3a6441b0e214697e2"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_4397838f84de4816a3c848ec4d1bdb31",
+            "InsertAfterTarget": "!bp_ab34171eaa2d48c2956d36dba395e201"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_89576231ef44465f81d8fbdf4726cb36",
+            "InsertAfterTarget": "!bp_4397838f84de4816a3c848ec4d1bdb31"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d4fdb6e025844b6f81a966df91c385c0",
+            "InsertAfterTarget": "!bp_89576231ef44465f81d8fbdf4726cb36"
+          }
+        ]
+      }
+    },
+    {
+      "PatchType": "PatchElement",
+      "Target": "$AddFeaturesToLevelUp$76d6e65e-8846-4cf9-af9f-86b536b43eed",
+      "ElementPatch": {
+        "m_Features": [
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d06f8b7965bd4ea79b1b80878784477a",
+            "InsertAfterTarget": "!bp_7d4974feb0804b12bb3b673aa665ced3"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_7567621ce60a4066b34140994450ced9",
+            "InsertAfterTarget": "!bp_d06f8b7965bd4ea79b1b80878784477a"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_625ca6c088b940f3a6441b0e214697e2",
+            "InsertAfterTarget": "!bp_7567621ce60a4066b34140994450ced9"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_ab34171eaa2d48c2956d36dba395e201",
+            "InsertAfterTarget": "!bp_625ca6c088b940f3a6441b0e214697e2"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_4397838f84de4816a3c848ec4d1bdb31",
+            "InsertAfterTarget": "!bp_ab34171eaa2d48c2956d36dba395e201"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_89576231ef44465f81d8fbdf4726cb36",
+            "InsertAfterTarget": "!bp_4397838f84de4816a3c848ec4d1bdb31"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d4fdb6e025844b6f81a966df91c385c0",
+            "InsertAfterTarget": "!bp_89576231ef44465f81d8fbdf4726cb36"
+          }
+        ]
+      }
+    },
+    {
+      "PatchType": "PatchElement",
+      "Target": "$AddFeaturesToLevelUp$aa1c1a86-5a89-4b8d-8dfd-054db62d7bea",
+      "ElementPatch": {
+        "m_Features": [
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d06f8b7965bd4ea79b1b80878784477a",
+            "InsertAfterTarget": "!bp_7d4974feb0804b12bb3b673aa665ced3"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_7567621ce60a4066b34140994450ced9",
+            "InsertAfterTarget": "!bp_d06f8b7965bd4ea79b1b80878784477a"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_625ca6c088b940f3a6441b0e214697e2",
+            "InsertAfterTarget": "!bp_7567621ce60a4066b34140994450ced9"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_ab34171eaa2d48c2956d36dba395e201",
+            "InsertAfterTarget": "!bp_625ca6c088b940f3a6441b0e214697e2"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_4397838f84de4816a3c848ec4d1bdb31",
+            "InsertAfterTarget": "!bp_ab34171eaa2d48c2956d36dba395e201"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_89576231ef44465f81d8fbdf4726cb36",
+            "InsertAfterTarget": "!bp_4397838f84de4816a3c848ec4d1bdb31"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d4fdb6e025844b6f81a966df91c385c0",
+            "InsertAfterTarget": "!bp_89576231ef44465f81d8fbdf4726cb36"
+          }
+        ]
+      }
+    },
+    {
+      "PatchType": "PatchElement",
+      "Target": "$AddFeaturesToLevelUp$fddd4e51-663c-43a4-a255-1eb7ff51a00b",
+      "ElementPatch": {
+        "m_Features": [
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d06f8b7965bd4ea79b1b80878784477a",
+            "InsertAfterTarget": "!bp_7d4974feb0804b12bb3b673aa665ced3"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_7567621ce60a4066b34140994450ced9",
+            "InsertAfterTarget": "!bp_d06f8b7965bd4ea79b1b80878784477a"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_625ca6c088b940f3a6441b0e214697e2",
+            "InsertAfterTarget": "!bp_7567621ce60a4066b34140994450ced9"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_ab34171eaa2d48c2956d36dba395e201",
+            "InsertAfterTarget": "!bp_625ca6c088b940f3a6441b0e214697e2"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_4397838f84de4816a3c848ec4d1bdb31",
+            "InsertAfterTarget": "!bp_ab34171eaa2d48c2956d36dba395e201"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_89576231ef44465f81d8fbdf4726cb36",
+            "InsertAfterTarget": "!bp_4397838f84de4816a3c848ec4d1bdb31"
+          },
+          {
+            "PatchType": "Insert",
+            "NewElement": "!bp_d4fdb6e025844b6f81a966df91c385c0",
+            "InsertAfterTarget": "!bp_89576231ef44465f81d8fbdf4726cb36"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "Progression": {
+    "m_CareerPaths": [
+      {
+        "PatchType": "Insert",
+        "NewElement": "!bp_0d362f1235ff4fe0befef32a9735ee73",
+        "InsertAfterTarget": "!bp_f95e3d9a049345ec918926f092ec67e2"
+      },
+      {
+        "PatchType": "Insert",
+        "NewElement": "!bp_f6dc307e820d43ebbc26ca03b068aab7",
+        "InsertAfterTarget": "!bp_0d362f1235ff4fe0befef32a9735ee73"
+      }
+    ]
+  }
+}

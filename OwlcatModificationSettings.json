@@ -1,0 +1,76 @@
+{
+    "BundlesLayout": {
+        "m_Guids": [],
+        "m_Bundles": []
+    },
+    "BundleDependencies": {
+        "m_List": [
+            {
+                "Key": "Bundles\\zz_sanctic_BlueprintDirectReferences",
+                "Value": []
+            }
+        ]
+    },
+    "BlueprintPatches": [
+        {
+            "Guid": "a6a38016b90148878593d977d96b8264",
+            "Filename": "SancticBaseFeature",
+            "PatchType": 2
+        },
+        {
+            "Guid": "bcefe9c41c7841c9a99b1dbac1793025",
+            "Filename": "AscensionCareerPath",
+            "PatchType": 2
+        },
+        {
+            "Guid": "2d77316c72b9ed44f888ceefc2a131f6",
+            "Filename": "BlueprintRoot",
+            "PatchType": 2
+        },
+        {
+            "Guid": "946b4ecd52904a07bb4984bc112c7e76",
+            "Filename": "StatAdvancementSelection",
+            "PatchType": 2
+        },
+        {
+            "Guid": "780fc74432984775944fed69bb8cbe85",
+            "Filename": "StatAdvancementSelectionRank2",
+            "PatchType": 2
+        },
+        {
+            "Guid": "2fb7109dc64f49f38354d07b9b37bbf6",
+            "Filename": "StatAdvancementSelectionRank3",
+            "PatchType": 2
+        },
+        {
+            "Guid": "2e3756e28ece47508977b5628645aefc",
+            "Filename": "GiveWeapons_Holder",
+            "PatchType": 2
+        },
+        {
+            "Guid": "b485d1c8f1264f1e82c3f9c24ef15a02",
+            "Filename": "SpawnCorridorClassChest",
+            "PatchType": 2
+        },
+        {
+            "Guid": "7b826c9b98eb4bc88155c73993e15caf",
+            "Filename": "XPTable",
+            "PatchType": 2
+        },
+        {
+            "Guid": "385b380a81d941baac49e56cb7123085",
+            "Filename": "SkillAdvancementSelection",
+            "PatchType": 2
+        },
+        {
+            "Guid": "0cc826a008224ea4b3429240a81d4d1c",
+            "Filename": "SkillAdvancementSelectionRank2",
+            "PatchType": 2
+        },
+        {
+            "Guid": "db4bd711708442baaace3d41d6efb7f6",
+            "Filename": "SkillAdvancementSelectionRank3",
+            "PatchType": 2
+        }
+    ]
+}

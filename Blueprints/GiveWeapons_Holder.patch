@@ -1,0 +1,32 @@
+{
+  "Author": "Unknown",
+  "Actions": {
+    "Actions": [
+      {
+        "PatchType": "PatchElement",
+        "Target": "$Conditional$98f27c7d51ee4c8693225c1d7216974d",
+        "ElementPatch": {
+          "ConditionsChecker": {
+            "Operation": "Or",
+            "Conditions": [
+              {
+                "PatchType": "Insert",
+                "NewElement": {
+                  "$type": "f310985bf2724df4a97b165f74b806e8, HasFact",
+                  "name": "$HasFact$eda12752a6544daca3742c82d7f81103",
+                  "Not": false,
+                  "Unit": {
+                    "$type": "25c132cb07bfaef4683b062a74f6e012, PlayerCharacter",
+                    "name": "$PlayerCharacter$501c5b3f871945959fa6c08091185764"
+                  },
+                  "m_Fact": "!bp_0d362f1235ff4fe0befef32a9735ee73"
+                },
+                "InsertAfterTarget": "$HasFact$ea914c9253c8499fba16056facb3f4ca"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
